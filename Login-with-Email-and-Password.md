@@ -1,4 +1,4 @@
-Here is the workflow for classic **Email** and **Pasword**:
+Here is the workflow for classic **Email** and **Password** login:
 
 1. **Client:** Enter your email and password into the login form.
 2. **Client:** On form submit call `$auth.login()` with email and password.
