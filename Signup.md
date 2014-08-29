@@ -1,4 +1,4 @@
-Here is how you **signup** with **Email** and **Password**:
+Here is the workflow for **signup** with **Email** and **Password**:
 
 1. **Client:** Enter your email and password into the signup form.
 2. **Client:** On form submit call `$auth.signup()` with email and password.
