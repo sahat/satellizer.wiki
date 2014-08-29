@@ -1,4 +1,4 @@
-Here is the workflow for OAuth1:
+Here is the workflow for **OAuth1**:
 
 1. **Client:** Open a popup window via `$auth.authenticate('provider_name')`.
 2. **Client:** Unlike OAuth 2.0 you cannot go directly to the authentication screen without
