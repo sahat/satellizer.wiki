@@ -8,3 +8,5 @@ Here is the workflow for classic **Email** and **Password** login:
 5. **Server:** Reply with JSON Web Token.
 13. **Client:** Parse the token, extract user information from the
 payload and save it to Local Storage for subsequent use after page reload.
+
+**NOTE:** You are not forced to use an **email** you can use a **username** u other thing.
