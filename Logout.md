@@ -1,5 +1,2 @@
-Here is the workflow for **logout**:
-
-1. **Client:** Delete `currentUser` from the `$rootScope`.
-2. **Client:** Delete `jwtToken` from the Local Storage.
-3. **Client:** Redirect to `logoutRedirect`. (Default: `/`)
+1. **Client:** Delete `satellizer_token` from *Local Storage*.
+2. **Client:** Redirect to the `logoutRedirect` route. *Default: `/`*.
