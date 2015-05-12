@@ -1,3 +1,5 @@
+# Oudated 05/11/2015.
+
 1. **Client:** Open a popup window via `$auth.authenticate('provider name')`.
 2. **Client:** Unlike OAuth 2.0, you cannot go directly to the authentication 
 screen without a valid *request token*.
