@@ -29,7 +29,7 @@ exists, grab the existing user, otherwise create a new user account.
 12. **Client:** Parse the token and save it to *Local Storage* for subsequent
 use after page reload.
 
-### <img height="34" align="top" src="http://1.bp.blogspot.com/-viEzwSKi7pc/UDHCjbDPaiI/AAAAAAAAB1Q/0WdW20c2g6E/s1600/OAuth2.png"> Login with OAuth 2.0
+### <img height="34" align="top" src="https://getkong.org/assets/images/icons/plugins/oauth2-authentication.png"> Login with OAuth 2.0
 
 1. **Client:** Open a popup window via `$auth.authenticate('provider name')`.
 2. **Client:** Sign in with that provider, if necessary, then authorize the application.
