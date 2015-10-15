@@ -1,1 +1,0 @@
-1. **Client:** Delete `satellizer_token` from *Local Storage*.
