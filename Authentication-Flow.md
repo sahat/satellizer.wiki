@@ -1,4 +1,4 @@
-### Login with Email and Password
+### <img height="34" align="top" src="https://cdn3.iconfinder.com/data/icons/musthave/128/Key.png"> Login with Email and Password
 
 1. **Client:** Enter your email and password into the login form.
 2. **Client:** On form submit call `$auth.login()` with email and password.
@@ -9,7 +9,7 @@
 7. **Client:** Parse the token and save it to *Local Storage* for subsequent
 use after page reload.
 
-### Login with OAuth 1.0
+### <img height="34" align="top" src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/d2/Oauth_logo.svg/180px-Oauth_logo.svg.png"> Login with OAuth 1.0
 
 1. **Client:** Open an **empty** popup window via `$auth.authenticate('provider name')`.
 2. **Client:** Unlike OAuth 2.0, with OAuth 1.0 you cannot go directly to the authorization 
@@ -27,4 +27,22 @@ the application.
 exists, grab the existing user, otherwise create a new user account.
 11. **Server:** Create a JSON Web Token and send it back to the client.
 12. **Client:** Parse the token and save it to *Local Storage* for subsequent
+use after page reload.
+
+### <img height="34" align="top" src="https://cdn.tutsplus.com/net/uploads/2013/07/oauth-retina-preview.jpg"> Login with OAuth 2.0
+
+1. **Client:** Open a popup window via `$auth.authenticate('provider name')`.
+2. **Client:** Sign in with that provider, if necessary, then authorize the application.
+3. **Client:** After successful authorization, the popup is redirected back to 
+your app, e.g. *http://localhost:3000*,  with the `code` (authorization code)
+query string parameter.
+4. **Client:** The `code` parameter is sent back to the  parent window that opened the popup.
+5. **Client:** Parent window closes the popup and sends a **POST** 
+request to */auth/provider* with`code` parameter.
+6. **Server:** *Authorization code* is exchanged for *access token*.
+7. **Server:** User information is retrived using the *access token* from **Step 6**.
+8. **Server:** Look up the user by their unique *Provider ID*. If user already 
+exists, grab the existing user, otherwise create a new user account.
+9. **Server:** In both cases of Step 8, create a JSON Web Token and send it back to the client.
+10. **Client:** Parse the token and save it to *Local Storage* for subsequent
 use after page reload.
