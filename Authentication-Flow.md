@@ -1,4 +1,4 @@
-### <img height="34" align="top" src="https://cdn3.iconfinder.com/data/icons/musthave/128/Key.png"> Login with Email and Password
+### <img height="34" align="top" src="http://tech-lives.com/wp-content/uploads/2012/03/Lock-icon.png"> Login with Email and Password
 
 1. **Client:** Enter your email and password into the login form.
 2. **Client:** On form submit call `$auth.login()` with email and password.
@@ -29,7 +29,7 @@ exists, grab the existing user, otherwise create a new user account.
 12. **Client:** Parse the token and save it to *Local Storage* for subsequent
 use after page reload.
 
-### <img height="34" align="top" src="https://cdn.tutsplus.com/net/uploads/2013/07/oauth-retina-preview.jpg"> Login with OAuth 2.0
+### <img height="34" align="top" src="http://1.bp.blogspot.com/-viEzwSKi7pc/UDHCjbDPaiI/AAAAAAAAB1Q/0WdW20c2g6E/s1600/OAuth2.png"> Login with OAuth 2.0
 
 1. **Client:** Open a popup window via `$auth.authenticate('provider name')`.
 2. **Client:** Sign in with that provider, if necessary, then authorize the application.
