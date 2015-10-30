@@ -49,5 +49,5 @@ exists, grab the existing user, otherwise create a new user account.
 10. <img height="24" align="top" src="https://i.ytimg.com/i/bn1OgGei-DV7aSRo_HaAiw/mq1.jpg?v=4f8f2cc9"> **Client:** Parse the token and save it to *Local Storage* for subsequent
 use after page reload.
 
-### <img height="34" align="top" src="http://www.clker.com/cliparts/e/a/0/6/13165939071654987882logout-md.png"> Logout
+### <img height="34" align="top" src="http://uxrepo.com/static/icon-sets/font-awesome/svg/logout.svg"> Logout
 1. <img height="24" align="top" src="https://i.ytimg.com/i/bn1OgGei-DV7aSRo_HaAiw/mq1.jpg?v=4f8f2cc9"> **Client:** Remove token from Local Storage.
