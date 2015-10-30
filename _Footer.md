@@ -1,2 +1,2 @@
-← Previous [Text](#)
+← Previous [Home](#)
 → Next [Text](#)
