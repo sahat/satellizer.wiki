@@ -1,2 +1,1 @@
-← Previous [Home](#)
-→ Next [Text](#)
+→ Next [FAQ](#)
