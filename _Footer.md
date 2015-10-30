@@ -1,0 +1,2 @@
+← Previous [Text](#)
+→ Next [Text](#)
